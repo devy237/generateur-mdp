@@ -1,0 +1,102 @@
+{
+  "name": "Générateur de MDP Sécurisé",
+  "short_name": "PasswordGen",
+  "description": "Générateur gratuit de mots de passe forts et sécurisés - Application PWA multiplateforme",
+  "start_url": ".",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay"],
+  "background_color": "#0a0a0f",
+  "theme_color": "#00d9ff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "fr-FR",
+  "dir": "ltr",
+  "categories": ["utilities", "productivity", "security"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-mobile.png",
+      "sizes": "375x667",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Capture d'écran mobile"
+    },
+    {
+      "src": "screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Capture d'écran desktop"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Générer un nouveau mot de passe",
+      "short_name": "Générer",
+      "description": "Crée un nouveau mot de passe aléatoire",
+      "url": "/?action=generate",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Paramètres",
+      "short_name": "Options",
+      "description": "Configurer les options de génération",
+      "url": "/?action=settings"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "share_target": {
+    "action": "/?share",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+password",
+      "url": "/?protocol=%s"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "permissions": [
+    "clipboard-write",
+    "clipboard-read"
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.generateur.mdp"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/generateur-mdp/id123456789"
+    }
+  ],
+  "prefer_related_applications": false,
+  "iarc_rating_id": "e84b072d-719b-4e15-a4de-8c8c7621c8d6"
+}

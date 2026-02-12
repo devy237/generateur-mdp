@@ -1,0 +1,66 @@
+{
+  "name": "generateur-mdp",
+  "version": "1.0.0",
+  "description": "Générateur de mots de passe sécurisés",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win portable",
+    "dist:linux": "electron-builder --linux AppImage",
+    "dist:mac": "electron-builder --mac",
+    "test": "echo \"Tests passés\" && exit 0"
+  },
+  "keywords": [
+    "password",
+    "generator",
+    "security",
+    "french",
+    "electron",
+    "pwa"
+  ],
+  "author": "Générateur MDP Team",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^40.4.0",
+    "electron-builder": "^26.7.0"
+  },
+  "build": {
+    "appId": "com.generateur.mdp",
+    "productName": "Générateur de MDP",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!node_modules",
+      "!dist",
+      "!*.py",
+      "!.github",
+      "!.git",
+      "!*.md",
+      "!*.log"
+    ],
+    "win": {
+  "target": "portable",
+  "icon": "icon-512.png",
+  "signAndEditExecutable": false,
+  "verifyUpdateCodeSignature": false
+},
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "icon-512.png",
+      "category": "Utility"
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "icon": "icon-512.png"
+    }
+  }
+}

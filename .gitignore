@@ -1,0 +1,135 @@
+# ================================
+# DEPENDANCES ET BUILD
+# ================================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Electron build
+dist/
+build/
+out/
+release/
+app-update.yml
+
+# Exécutables générés
+*.exe
+*.AppImage
+*.deb
+*.rpm
+*.dmg
+*.zip
+*.tar.gz
+*.blockmap
+
+# ================================
+# ENVIRONNEMENT ET CONFIGURATION
+# ================================
+
+# Fichiers d'environnement (SENSIBLE!)
+.env
+.env.local
+.env.*.local
+
+# Configuration locale
+*.local
+config.local.*
+settings.json
+
+# ================================
+# SYSTÈME ET ÉDITEURS
+# ================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+
+# Éditeurs de code
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.code-workspace
+
+# ================================
+# TEMPORAIRES ET LOGS
+# ================================
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache
+.cache/
+__pycache__/
+*.py[cod]
+
+# ================================
+# NOTRE PROJET - EXCEPTIONS
+# ================================
+
+# On garde ces fichiers dans le dépôt :
+!icon-512.png
+!icon-192.png
+!favicon.ico
+!images/logo.svg
+
+# Mais on ignore les icônes générées par erreur :
+icon-*.png
+*.ico
+!favicon.ico  # Exception : on garde favicon.ico
+
+# ================================
+# TESTS ET COUVERTURE
+# ================================
+
+coverage/
+.nyc_output
+*.lcov
+.istanbul
+
+# ================================
+# AUTRES
+# ================================
+
+# Crash dumps
+Crashpad/
+*.dmp
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*.old
+
+# Fichiers de verrouillage
+*.lock
+*.pid
+*.pid.lock
